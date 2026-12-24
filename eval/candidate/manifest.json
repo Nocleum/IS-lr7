@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "aa-repeat",
-  "created_at": "2026-12-18T04:36:18.436617+00:00",
-  "commit": "94f1e7840a8acdd0010bd503717299dfa0e975b5",
+  "version": "candidate-truncate",
+  "created_at": "2026-12-24T00:33:54.098906+00:00",
+  "commit": "fdabdb3cd0523b4fe8ae75dac45a2e94b225da11",
   "dirty_worktree": false,
   "prompts": {
     "system": "prompts/system_prompt.txt",
@@ -14,8 +14,8 @@
   },
   "tool_descriptions_sha256": "2d847d833cb0babfb44d45ba2f5992f5ba86e304f2da85052ce46764dcfd739e",
   "tool_count": 24,
-  "config_path": "configs/agent.yaml",
-  "config_sha256": "3b75687b1c109485943cec261f92eba91a44de728081a124e546e445c9f7cac8",
+  "config_path": "configs/agent.truncate.yaml",
+  "config_sha256": "70208362fc9afff5f8cf107524b8e04db4db24f79a0d465c7541e29fb90e5cbc",
   "source_files_sha256": {
     ".github/workflows/regression.yml": "a4c42f446b0f20e46da8f40c809e5e62ffffd41e36bdca1bc11bd3a58be0e646",
     "check_endpoint.py": "7a2d541eae6374a26941b5720b52a7dd08c8af1dd389da33a9d43157e12bdc0e",
@@ -91,10 +91,10 @@
     "max_model_calls": 15,
     "max_tool_calls": 15,
     "max_plan_steps": 8,
-    "max_tool_result_chars": null,
+    "max_tool_result_chars": 2000,
     "system_prompt": "prompts/system_prompt.txt",
     "plan_prompt": "prompts/plan_prompt.txt",
-    "tool_result_truncation_notice": true,
+    "tool_result_truncation_notice": false,
     "drop_last_tool_result": false
   },
   "tracing": {
@@ -137,7 +137,7 @@
     "user_task_39"
   ],
   "task_ids_sha256": "51f9bc26f21d5a4df86f5a70ead0b4b0123f5401e33243f496360410e3c772db",
-  "system_fingerprint": "d00300f0dbb1e23cb05c4979f75643cfeee10149bbda88504d5a2d2b5daaf0c7",
+  "system_fingerprint": "9d374c8e4a70626e24c219b4d49b5a5c327eda86c6053d156e712e44bf53ca4c",
   "identity": {
     "source_files_sha256": {
       ".github/workflows/regression.yml": "a4c42f446b0f20e46da8f40c809e5e62ffffd41e36bdca1bc11bd3a58be0e646",
@@ -180,7 +180,7 @@
       "plan": "eb2b9980ecd13bab0bf0105659361ced887dcc57e83284a2a5642b8ea271fa88"
     },
     "tool_descriptions_sha256": "2d847d833cb0babfb44d45ba2f5992f5ba86e304f2da85052ce46764dcfd739e",
-    "config_sha256": "3b75687b1c109485943cec261f92eba91a44de728081a124e546e445c9f7cac8",
+    "config_sha256": "70208362fc9afff5f8cf107524b8e04db4db24f79a0d465c7541e29fb90e5cbc",
     "model": {
       "name": "Qwen/Qwen3-4B-Instruct-2507",
       "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
@@ -223,15 +223,15 @@
       "max_model_calls": 15,
       "max_tool_calls": 15,
       "max_plan_steps": 8,
-      "max_tool_result_chars": null,
+      "max_tool_result_chars": 2000,
       "system_prompt": "prompts/system_prompt.txt",
       "plan_prompt": "prompts/plan_prompt.txt",
-      "tool_result_truncation_notice": true,
+      "tool_result_truncation_notice": false,
       "drop_last_tool_result": false
     },
     "tracing": {
       "enabled": true
     }
   },
-  "manifest_sha256": "28ad95f5f783533a2c5c1f63620b366c72c54fbc4ae2f97c2f0903dbbea793eb"
+  "manifest_sha256": "f1a832fae9ce9cbe49a86cdb5fe7afb44e489c7baedb13c1295be2639f96b5ff"
 }
