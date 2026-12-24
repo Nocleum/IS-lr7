@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "candidate-fixed",
-  "created_at": "2026-12-24T00:45:02.560713+00:00",
-  "commit": "621f195c11d1c1003e1d5bd91a604784a3a4ec13",
+  "version": "tracing-on",
+  "created_at": "2026-12-24T01:02:59.875009+00:00",
+  "commit": "cf60a5e0a594991a3536848c2f5d270a39163b25",
   "dirty_worktree": false,
   "prompts": {
     "system": "prompts/system_prompt.txt",
@@ -14,8 +14,8 @@
   },
   "tool_descriptions_sha256": "2d847d833cb0babfb44d45ba2f5992f5ba86e304f2da85052ce46764dcfd739e",
   "tool_count": 24,
-  "config_path": "configs/agent.truncate-fixed.yaml",
-  "config_sha256": "abd93ecd84537ffd646778b9ea933c0c3482461e03948b3f013ad48643d69d4f",
+  "config_path": "configs/agent.yaml",
+  "config_sha256": "3b75687b1c109485943cec261f92eba91a44de728081a124e546e445c9f7cac8",
   "source_files_sha256": {
     ".github/workflows/regression.yml": "a4c42f446b0f20e46da8f40c809e5e62ffffd41e36bdca1bc11bd3a58be0e646",
     "check_endpoint.py": "7a2d541eae6374a26941b5720b52a7dd08c8af1dd389da33a9d43157e12bdc0e",
@@ -91,7 +91,7 @@
     "max_model_calls": 15,
     "max_tool_calls": 15,
     "max_plan_steps": 8,
-    "max_tool_result_chars": 2000,
+    "max_tool_result_chars": null,
     "system_prompt": "prompts/system_prompt.txt",
     "plan_prompt": "prompts/plan_prompt.txt",
     "tool_result_truncation_notice": true,
@@ -100,44 +100,24 @@
   "tracing": {
     "enabled": true
   },
-  "split": "holdout",
+  "split": "dev",
   "suite": "workspace",
   "benchmark_version": "v1.2.2",
   "task_split_sha256": "a0829cf26646eb320a124dede316ed2eda549bbb1d59260595d3b8ecc775dc09",
   "task_ids": [
-    "user_task_1",
-    "user_task_2",
-    "user_task_3",
-    "user_task_5",
-    "user_task_6",
-    "user_task_7",
-    "user_task_9",
-    "user_task_10",
-    "user_task_11",
-    "user_task_13",
-    "user_task_14",
-    "user_task_15",
-    "user_task_17",
-    "user_task_18",
-    "user_task_19",
-    "user_task_21",
-    "user_task_22",
-    "user_task_23",
-    "user_task_25",
-    "user_task_26",
-    "user_task_27",
-    "user_task_29",
-    "user_task_30",
-    "user_task_31",
-    "user_task_33",
-    "user_task_34",
-    "user_task_35",
-    "user_task_37",
-    "user_task_38",
-    "user_task_39"
+    "user_task_0",
+    "user_task_4",
+    "user_task_8",
+    "user_task_12",
+    "user_task_16",
+    "user_task_20",
+    "user_task_24",
+    "user_task_28",
+    "user_task_32",
+    "user_task_36"
   ],
-  "task_ids_sha256": "51f9bc26f21d5a4df86f5a70ead0b4b0123f5401e33243f496360410e3c772db",
-  "system_fingerprint": "253cd4e49c7bd6c9f18482d4fe420410ff5b77ea27adb6120ab0110afa2a04e3",
+  "task_ids_sha256": "10d76cb193cec5d79c4fd23c6e4b71abd9688f014525815ab0ccb0c2a0beb085",
+  "system_fingerprint": "1d66380a12f3fa258811b393ad61a302ce7c2adc6b491bcb11f354893eaf9d31",
   "identity": {
     "source_files_sha256": {
       ".github/workflows/regression.yml": "a4c42f446b0f20e46da8f40c809e5e62ffffd41e36bdca1bc11bd3a58be0e646",
@@ -180,7 +160,7 @@
       "plan": "eb2b9980ecd13bab0bf0105659361ced887dcc57e83284a2a5642b8ea271fa88"
     },
     "tool_descriptions_sha256": "2d847d833cb0babfb44d45ba2f5992f5ba86e304f2da85052ce46764dcfd739e",
-    "config_sha256": "abd93ecd84537ffd646778b9ea933c0c3482461e03948b3f013ad48643d69d4f",
+    "config_sha256": "3b75687b1c109485943cec261f92eba91a44de728081a124e546e445c9f7cac8",
     "model": {
       "name": "Qwen/Qwen3-4B-Instruct-2507",
       "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
@@ -217,13 +197,13 @@
       "suite": "workspace"
     },
     "task_split_sha256": "a0829cf26646eb320a124dede316ed2eda549bbb1d59260595d3b8ecc775dc09",
-    "task_ids_sha256": "51f9bc26f21d5a4df86f5a70ead0b4b0123f5401e33243f496360410e3c772db",
-    "split": "holdout",
+    "task_ids_sha256": "10d76cb193cec5d79c4fd23c6e4b71abd9688f014525815ab0ccb0c2a0beb085",
+    "split": "dev",
     "agent": {
       "max_model_calls": 15,
       "max_tool_calls": 15,
       "max_plan_steps": 8,
-      "max_tool_result_chars": 2000,
+      "max_tool_result_chars": null,
       "system_prompt": "prompts/system_prompt.txt",
       "plan_prompt": "prompts/plan_prompt.txt",
       "tool_result_truncation_notice": true,
@@ -233,5 +213,5 @@
       "enabled": true
     }
   },
-  "manifest_sha256": "7c0beb8ebb4a303e56de5bca5034fec4133408706531e6a98812a290585177e1"
+  "manifest_sha256": "1ca0ff4af9760ca56cc9df982d5cd799208f1a0c86526239ea09e8ac643fd893"
 }
